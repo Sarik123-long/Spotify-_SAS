@@ -1,0 +1,39 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA spotify_raw
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote spotify_raw (25 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA spotify_clean
+
+
+NOTE: Read 25 rows from spotify_raw.
+NOTE: Wrote spotify_clean (25 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA spotify_clean
+
+
+NOTE: Read 25 rows from spotify_clean.
+NOTE: Wrote spotify_clean (25 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA spotify_tree
+
+
+NOTE: Read 25 rows from spotify_clean.
+NOTE: Wrote spotify_tree (25 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC HPSPLIT data=spotify_tree
+
+NOTE: PROC HPSPLIT completed.

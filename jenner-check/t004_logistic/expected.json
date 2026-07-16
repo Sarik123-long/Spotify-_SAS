@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-16T09:13:09Z",
+  "_captured_run_id": "r_c0c40dabaa5e4f138b0ff4122e410743",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote spotify_raw (25 rows, 15 columns).",
+    "NOTE: Wrote spotify_clean (25 rows, 15 columns).",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

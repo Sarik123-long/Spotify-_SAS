@@ -1,0 +1,41 @@
+
+                                                 The HPSPLIT Procedure                                                  
+
+Model Information
+Response Variable         HIGH_POPULARITY_LABEL
+Split Criterion           CHAID
+Pruning Method            Cost-Complexity
+Random Seed               123
+Number of Observations    25
+
+Predictors
+    1. DANCEABILITY
+    2. ENERGY
+    3. VALENCE
+    4. ACOUSTICNESS
+    5. LOUDNESS
+    6. TEMPO
+    7. GENRE
+
+Number of Leaves          11
+Final Tree Depth          6
+
+Fit Statistics
+  accuracy                   1.000000
+  misclass_rate              0.000000
+
+ROC / AUC by Class
+Class                               AUC
+High                           1.000000
+Low                            1.000000
+
+Variable Importance
+Variable                     Importance       Relative
+danceability                   0.750000       0.750000
+tempo                          0.250000       0.250000
+energy                         0.000000       0.000000
+valence                        0.000000       0.000000
+acousticness                   0.000000       0.000000
+loudness                       0.000000       0.000000
+genre                          0.000000       0.000000
+
