@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-16T09:13:09Z",
+  "_captured_run_id": "r_80540cef330b4eef8111f8243da844df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote spotify_raw (25 rows, 15 columns).",
+    "NOTE: Wrote spotify_clean (25 rows, 15 columns).",
+    "NOTE: PROC CONTENTS completed: 25 observations, 15 variables",
+    "NOTE: PROC PRINT completed: 10 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

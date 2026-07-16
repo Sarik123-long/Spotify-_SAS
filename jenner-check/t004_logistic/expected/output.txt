@@ -1,0 +1,54 @@
+                                     
+---------------------------  --------
+Number of Observations Read        25
+Number of Observations Used        25
+
+               Response Profile                
+  Probability modeled is high_popularity='1'   
+
+Ordered Value  high_popularity  Total Frequency
+-------------  ---------------  ---------------
+            1  0                             14
+            2  1                             11
+
+               Class Level Information                
+
+Class       Levels  Values                            
+--------  --------  ----------------------------------
+genre            5  classical electronic jazz pop rock
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: high_popularity
+
+Criterion     Value
+---------  --------
+AIC          36.296
+-2 Log L     34.296
+SC           37.515
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -0.2412          0.4029           0.3583      0.5495
+
+
+  Obs    track_name       genre  popularity  high_popularity  PRED_PROB
+-----  ------------  ----------  ----------  ---------------  ---------
+    1  Sunset Drive  pop                 72                1       0.44
+    2  Night Walk    rock                45                0       0.44
+    3  Ocean Breeze  jazz                58                0       0.44
+    4  Fireworks     electronic          88                1       0.44
+    5  Quiet Room    classical           61                1       0.44
+    6  Highway Star  rock                65                1       0.44
+    7  City Lights   pop                 42                0       0.44
+    8  Deep Blue     jazz                40                0       0.44
+    9  Electric Sky  electronic          53                0       0.44
+   10  Silent Hall   classical           25                0       0.44
+
+... 15 more observations (showing 10 of 25)
+

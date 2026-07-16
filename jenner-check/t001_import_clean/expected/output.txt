@@ -1,0 +1,79 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: spotify_raw
+Observations:  25
+Variables:     15
+
+Variables (in alphabetical order):
+
+  #  Variable          Type    Len  Format  Label
+---  ----------------  ----  -----  ------  -----
+  1  acousticness       Num      8          
+  2  artist            Char    200          
+  3  danceability       Num      8          
+  4  duration_ms        Num      8          
+  5  energy             Num      8          
+  6  genre             Char    200          
+  7  instrumentalness   Num      8          
+  8  liveness           Num      8          
+  9  loudness           Num      8          
+ 10  popularity         Num      8          
+ 11  speechiness        Num      8          
+ 12  tempo              Num      8          
+ 13  track_id          Char    200          
+ 14  track_name        Char    200          
+ 15  valence            Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  track_id    track_name         artist       genre  popularity  danceability  energy  valence  acousticness  loudness  tempo  duration_ms  instrumentalness  speechiness  liveness
+-----  --------  ------------  -------------  ----------  ----------  ------------  ------  -------  ------------  --------  -----  -----------  ----------------  -----------  --------
+    1  1         Sunset Drive  Alpha Waves    pop                 72          0.75    0.68     0.55          0.12      -5.2  120.4       210000             0.001         0.05      0.11
+    2  2         Night Walk    Beta Crew      rock                45          0.42    0.81      0.3          0.02      -4.1  140.2       250000              0.15         0.07      0.34
+    3  3         Ocean Breeze  Chill Society  jazz                58          0.55     0.4     0.62          0.65      -9.8   95.6       300000              0.35         0.04       0.1
+    4  4         Fireworks     DJ Pulse       electronic          88          0.83     0.9     0.75          0.03      -3.5    128       195000              0.02         0.09      0.22
+    5  5         Quiet Room    Echo Falls     classical           61          0.25    0.15      0.2          0.92     -18.4   60.2       320000              0.85         0.03      0.08
+    6  6         Highway Star  Fast Lane      rock                65          0.48    0.85     0.45          0.01      -4.8  150.5       220000               0.1         0.06       0.4
+    7  7         City Lights   Groove Union   pop                 42          0.78    0.72     0.68          0.08        -5  118.3       205000                 0         0.08      0.15
+    8  8         Deep Blue     Harmony Set    jazz                40           0.5    0.35      0.5           0.7     -10.2   90.1       280000               0.4         0.05      0.12
+    9  9         Electric Sky  Ion Storm      electronic          53          0.88    0.95      0.8          0.02      -2.9    132       190000              0.01          0.1      0.25
+   10  10        Silent Hall   Keys Ensemble  classical           25           0.2     0.1     0.18          0.95     -20.1     55       340000               0.9         0.02      0.07
+
+... 15 more observations (showing 10 of 25)
+
+                                                  The MEANS Procedure
+
+ Variable                N   N Miss
+ ----------------------------------
+ popularity             25        0
+ danceability           25        0
+ energy                 25        0
+ valence                25        0
+ acousticness           25        0
+ loudness               25        0
+ tempo                  25        0
+ duration_ms            25        0
+ instrumentalness       25        0
+ speechiness            25        0
+ liveness               25        0
+ ----------------------------------
+
+
+  Obs  track_id    track_name         artist       genre  popularity  danceability  energy  valence  acousticness  loudness  tempo  duration_ms  instrumentalness  speechiness  liveness  high_popularity
+-----  --------  ------------  -------------  ----------  ----------  ------------  ------  -------  ------------  --------  -----  -----------  ----------------  -----------  --------  ---------------
+    1  1         Sunset Drive  Alpha Waves    pop                 72          0.75    0.68     0.55          0.12      -5.2  120.4       210000             0.001         0.05      0.11                1
+    2  2         Night Walk    Beta Crew      rock                45          0.42    0.81      0.3          0.02      -4.1  140.2       250000              0.15         0.07      0.34                0
+    3  3         Ocean Breeze  Chill Society  jazz                58          0.55     0.4     0.62          0.65      -9.8   95.6       300000              0.35         0.04       0.1                0
+    4  4         Fireworks     DJ Pulse       electronic          88          0.83     0.9     0.75          0.03      -3.5    128       195000              0.02         0.09      0.22                1
+    5  5         Quiet Room    Echo Falls     classical           61          0.25    0.15      0.2          0.92     -18.4   60.2       320000              0.85         0.03      0.08                1
+    6  6         Highway Star  Fast Lane      rock                65          0.48    0.85     0.45          0.01      -4.8  150.5       220000               0.1         0.06       0.4                1
+    7  7         City Lights   Groove Union   pop                 42          0.78    0.72     0.68          0.08        -5  118.3       205000                 0         0.08      0.15                0
+    8  8         Deep Blue     Harmony Set    jazz                40           0.5    0.35      0.5           0.7     -10.2   90.1       280000               0.4         0.05      0.12                0
+    9  9         Electric Sky  Ion Storm      electronic          53          0.88    0.95      0.8          0.02      -2.9    132       190000              0.01          0.1      0.25                0
+   10  10        Silent Hall   Keys Ensemble  classical           25           0.2     0.1     0.18          0.95     -20.1     55       340000               0.9         0.02      0.07                0
+
+... 15 more observations (showing 10 of 25)
+

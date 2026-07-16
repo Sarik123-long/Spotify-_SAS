@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_clean",
+  "source_file": "Program 1 (2).sas",
+  "source_blob_sha": "d2a712ddbeeea3967d1f42640f2a0bf28cdf2853",
+  "source_commit": "3df83565529822b95cb31bd793e14c9ae8ed60d0",
+  "notes": "Task 1 (import/describe/clean). Swapped the hardcoded PROC IMPORT path for inline DATALINES with 25 mock tracks matching the CSV schema; kept PROC CONTENTS/PRINT/MEANS and the high_popularity derivation exactly as written."
+}

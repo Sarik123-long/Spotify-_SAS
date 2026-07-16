@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_eda_corr",
+  "source_file": "Program 1 (2).sas",
+  "source_blob_sha": "d2a712ddbeeea3967d1f42640f2a0bf28cdf2853",
+  "source_commit": "3df83565529822b95cb31bd793e14c9ae8ed60d0",
+  "notes": "Task 2 (EDA). Histogram, scatter, boxplot, and correlation matrix on the cleaned data, run against the same inline mock dataset."
+}
